@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orynva</title></head>
+<body style="font-family:system-ui,sans-serif;background:#0a1410;color:#e8f0ec;padding:32px;text-align:center">
+<p id="m">Opening Orynva…</p><p><a style="color:#34d399" href="/Orynva/">Tap here if nothing happens</a></p>
+<script>
+  // Wrong address on this domain (root, lowercase /orynva/, typos) -> go to the app.
+  // If the real app path /Orynva already gives a 404, the app is unpublished: show a message instead of looping.
+  if (/^\/Orynva(\/|$)/.test(location.pathname)) {
+    document.getElementById('m').textContent = 'The Orynva app is not published right now. Please try again later.';
+  } else { location.replace('/Orynva/'); }
+</script>
+</body></html>
